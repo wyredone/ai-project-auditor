@@ -1,0 +1,15 @@
+{
+  "target": "Illustrative plan",
+  "snapshot": "example-v1",
+  "scope": "all baseline categories",
+  "mode": "PLAN_PREDICTION",
+  "rubric_version": "0.1.0-provisional",
+  "checks": {
+    "functionality.1": {
+      "status": "PASS",
+      "evidence_status": "PREDICTED",
+      "evidence": "Example plan explicitly defines core workflow acceptance criteria."
+    }
+  },
+  "gates": {}
+}

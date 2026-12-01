@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "name",
+    "version",
+    "channel",
+    "rubric_version",
+    "entrypoint",
+    "sha256",
+    "source_files"
+  ],
+  "properties": {
+    "name": {
+      "const": "AI Project Auditor"
+    },
+    "version": {
+      "type": "string"
+    },
+    "channel": {
+      "enum": [
+        "preview",
+        "stable"
+      ]
+    },
+    "rubric_version": {
+      "type": "string"
+    },
+    "entrypoint": {
+      "const": "AUDITOR.md"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "source_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

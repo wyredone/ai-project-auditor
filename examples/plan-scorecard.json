@@ -1,0 +1,86 @@
+{
+  "target": "Illustrative plan",
+  "snapshot": "example-v1",
+  "scope": "all baseline categories",
+  "mode": "PLAN_PREDICTION",
+  "rubric_version": "0.1.0-provisional",
+  "quality": 100,
+  "provisional": true,
+  "coverage": 7.5,
+  "readiness": "PLAN_ONLY",
+  "categories": [
+    {
+      "id": "functionality",
+      "weight": 15,
+      "score": 100,
+      "coverage": 50
+    },
+    {
+      "id": "architecture",
+      "weight": 12,
+      "score": null,
+      "coverage": 0
+    },
+    {
+      "id": "security",
+      "weight": 12,
+      "score": null,
+      "coverage": 0
+    },
+    {
+      "id": "reliability",
+      "weight": 10,
+      "score": null,
+      "coverage": 0
+    },
+    {
+      "id": "testing",
+      "weight": 10,
+      "score": null,
+      "coverage": 0
+    },
+    {
+      "id": "code_quality",
+      "weight": 10,
+      "score": null,
+      "coverage": 0
+    },
+    {
+      "id": "maintainability",
+      "weight": 8,
+      "score": null,
+      "coverage": 0
+    },
+    {
+      "id": "performance",
+      "weight": 6,
+      "score": null,
+      "coverage": 0
+    },
+    {
+      "id": "ux",
+      "weight": 5,
+      "score": null,
+      "coverage": 0
+    },
+    {
+      "id": "documentation",
+      "weight": 4,
+      "score": null,
+      "coverage": 0
+    },
+    {
+      "id": "deployment",
+      "weight": 4,
+      "score": null,
+      "coverage": 0
+    },
+    {
+      "id": "scalability",
+      "weight": 4,
+      "score": null,
+      "coverage": 0
+    }
+  ],
+  "gates": {}
+}
