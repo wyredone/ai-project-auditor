@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "id": "voice-engine",
+  "supplemental_unweighted_checks": [
+    "Latency and interruption handling",
+    "Audio quality and concurrency"
+  ]
+}

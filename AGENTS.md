@@ -1,0 +1,2 @@
+# Repository instructions
+This repository defines an auditing protocol, not a target application. Edit canonical core files and rubric; regenerate AUDITOR.md and manifest with `python tools/build.py`. Run `python -m unittest discover -s tests -v`. Do not silently change scoring or publish releases. Keep the original ranking template intact when supplied; review any conflicts before approving a new rubric.

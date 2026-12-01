@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "id": "database",
+  "supplemental_unweighted_checks": [
+    "Migration and integrity",
+    "Backup and restore"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "id": "saas",
+  "supplemental_unweighted_checks": [
+    "Tenant isolation",
+    "Billing and observability"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "AI Project Auditor",
+  "version": "0.1.0",
+  "channel": "preview",
+  "rubric_version": "0.1.0-provisional",
+  "entrypoint": "AUDITOR.md",
+  "sha256": "ba9361c9085924a584c97ddf9dadc2196569be8e8f18c7a3d5e9418dd2d2fa48",
+  "source_files": [
+    "CONSTITUTION.md",
+    "core/protocol.md",
+    "core/report-format.md",
+    "core/update-protocol.md",
+    "rubrics/baseline.json",
+    "rubrics/profiles/ai-agent.json",
+    "rubrics/profiles/api.json",
+    "rubrics/profiles/database.json",
+    "rubrics/profiles/desktop.json",
+    "rubrics/profiles/mobile.json",
+    "rubrics/profiles/plan.json",
+    "rubrics/profiles/python.json",
+    "rubrics/profiles/saas.json",
+    "rubrics/profiles/voice-engine.json",
+    "rubrics/profiles/web.json",
+    "schemas/scorecard.schema.json"
+  ]
+}

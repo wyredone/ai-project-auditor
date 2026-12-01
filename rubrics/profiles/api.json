@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "id": "api",
+  "supplemental_unweighted_checks": [
+    "Contract and authentication",
+    "Rate limits and idempotency"
+  ]
+}

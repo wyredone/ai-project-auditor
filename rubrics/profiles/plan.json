@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "id": "plan",
+  "supplemental_unweighted_checks": [
+    "Acceptance criteria",
+    "Feasibility and dependencies"
+  ]
+}

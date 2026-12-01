@@ -1,0 +1,174 @@
+{
+  "version": "0.1.0-provisional",
+  "status": "provisional: original Windows template unavailable",
+  "categories": [
+    {
+      "id": "functionality",
+      "weight": 15,
+      "checks": [
+        {
+          "id": "functionality.1",
+          "criterion": "Core workflows meet requirements"
+        },
+        {
+          "id": "functionality.2",
+          "criterion": "Failure paths behave correctly"
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "weight": 12,
+      "checks": [
+        {
+          "id": "architecture.1",
+          "criterion": "Boundaries and dependencies are coherent"
+        },
+        {
+          "id": "architecture.2",
+          "criterion": "Data flows and interfaces are documented"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "weight": 12,
+      "checks": [
+        {
+          "id": "security.1",
+          "criterion": "Access controls match threat model"
+        },
+        {
+          "id": "security.2",
+          "criterion": "Secrets and dependencies are managed safely"
+        }
+      ]
+    },
+    {
+      "id": "reliability",
+      "weight": 10,
+      "checks": [
+        {
+          "id": "reliability.1",
+          "criterion": "Errors and recovery are handled"
+        },
+        {
+          "id": "reliability.2",
+          "criterion": "Data integrity is protected"
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "weight": 10,
+      "checks": [
+        {
+          "id": "testing.1",
+          "criterion": "Core behavior has meaningful tests"
+        },
+        {
+          "id": "testing.2",
+          "criterion": "Tests are reproducible"
+        }
+      ]
+    },
+    {
+      "id": "code_quality",
+      "weight": 10,
+      "checks": [
+        {
+          "id": "code_quality.1",
+          "criterion": "Code is clear and consistent"
+        },
+        {
+          "id": "code_quality.2",
+          "criterion": "Complexity and defects are controlled"
+        }
+      ]
+    },
+    {
+      "id": "maintainability",
+      "weight": 8,
+      "checks": [
+        {
+          "id": "maintainability.1",
+          "criterion": "Changes are localized"
+        },
+        {
+          "id": "maintainability.2",
+          "criterion": "Configuration is maintainable"
+        }
+      ]
+    },
+    {
+      "id": "performance",
+      "weight": 6,
+      "checks": [
+        {
+          "id": "performance.1",
+          "criterion": "Performance requirements are defined"
+        },
+        {
+          "id": "performance.2",
+          "criterion": "Resource usage meets requirements"
+        }
+      ]
+    },
+    {
+      "id": "ux",
+      "weight": 5,
+      "checks": [
+        {
+          "id": "ux.1",
+          "criterion": "Core interactions are usable"
+        },
+        {
+          "id": "ux.2",
+          "criterion": "Accessibility is considered"
+        }
+      ]
+    },
+    {
+      "id": "documentation",
+      "weight": 4,
+      "checks": [
+        {
+          "id": "documentation.1",
+          "criterion": "Setup is reproducible"
+        },
+        {
+          "id": "documentation.2",
+          "criterion": "Usage and limitations are documented"
+        }
+      ]
+    },
+    {
+      "id": "deployment",
+      "weight": 4,
+      "checks": [
+        {
+          "id": "deployment.1",
+          "criterion": "Build and deployment are repeatable"
+        },
+        {
+          "id": "deployment.2",
+          "criterion": "Rollback and operational needs are addressed"
+        }
+      ]
+    },
+    {
+      "id": "scalability",
+      "weight": 4,
+      "checks": [
+        {
+          "id": "scalability.1",
+          "criterion": "Capacity assumptions are explicit"
+        },
+        {
+          "id": "scalability.2",
+          "criterion": "Growth bottlenecks are addressed"
+        }
+      ]
+    }
+  ]
+}

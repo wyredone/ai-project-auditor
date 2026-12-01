@@ -1,0 +1,2 @@
+# Benchmark protocol
+Use independent blinded audits of frozen fixtures. Compare expected findings, unsupported claims, evidence coverage, scoring consistency and schema validity. Record provider/model and framework commit. External model calls require separate authorization and credentials; no provider benchmark has been run. Start with the example partial plan and tests for unknown evidence, critical gates, incompatible comparisons and loader integrity.

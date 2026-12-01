@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "id": "web",
+  "supplemental_unweighted_checks": [
+    "Accessibility and browser compatibility",
+    "Session and API security"
+  ]
+}

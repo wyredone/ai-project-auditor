@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "id": "ai-agent",
+  "supplemental_unweighted_checks": [
+    "Tool authorization and prompt injection",
+    "Evaluation and hallucination handling"
+  ]
+}

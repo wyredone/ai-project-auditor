@@ -1,0 +1,2 @@
+# Publication
+This repository is public. Keep target data private. Review the original rubric and licensing before a stable release. Enable branch protection/reviews and CI. After approval, update VERSION, CHANNEL (stable), rubric status/version and CHANGELOG.md, then build and test. Create a stable release with `gh release create vX.Y.Z AUDITOR.md manifest.json --title vX.Y.Z --notes-file CHANGELOG.md`. Preview releases should use `--prerelease` and are not selected by the stable loader. No automatic publication in CI.

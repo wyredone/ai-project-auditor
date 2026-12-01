@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "id": "mobile",
+  "supplemental_unweighted_checks": [
+    "Permissions and lifecycle",
+    "Offline behavior"
+  ]
+}

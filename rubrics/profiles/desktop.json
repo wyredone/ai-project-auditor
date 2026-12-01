@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "id": "desktop",
+  "supplemental_unweighted_checks": [
+    "Install and update behavior",
+    "OS compatibility and local storage"
+  ]
+}

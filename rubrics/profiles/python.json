@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "id": "python",
+  "supplemental_unweighted_checks": [
+    "Packaging and dependency isolation",
+    "Error handling and portability"
+  ]
+}
